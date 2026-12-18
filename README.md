@@ -5,7 +5,6 @@
 
 - 💬 Ask me about Java ,or anything you like.
 
-- 📫 How to reach me : <a href="https://www.linkedin.com/in/ritik1104/">LinkedIn -@ritik1104</a> , <a href="https://twitter.com/ritik11104">Twitter-@ritik1104</a> 
 
 - ⚡ Fun fact : Batman is gay.
 <img hight="300" width="300" align="left" alt="GIF" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/93195.gif">
